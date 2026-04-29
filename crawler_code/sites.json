@@ -1,0 +1,62 @@
+{
+  "qinshui": {
+    "start_url": "https://xxgk.qinshui.gov.cn/",
+    "department_block_title": "县政府工作部门",
+    "department_link_selector": "ul a[href]",
+    "request_delay": 0.2,
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "page_limit": 50,
+    "category_keywords": {
+      "机构法定职责": ["机构法定职责", "机构职责", "法定职责", "部门职责"],
+      "领导信息": ["领导信息", "领导介绍"],
+      "内设机构": ["内设机构"],
+      "下属单位": ["下属单位", "直属单位", "二级机构"]
+    }
+  },
+  "lingchuan": {
+    "start_url": "https://xxgk.lczf.gov.cn/",
+    "department_block_title": "工作部门信息公开",
+    "department_link_selector": "ul a[href]",
+    "request_delay": 0.2,
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "page_limit": 50,
+    "category_keywords": {
+      "机构法定职责": ["机构法定职责", "机构职责", "法定职责", "部门职责"],
+      "领导信息": ["领导信息", "领导介绍", "领导简介"],
+      "内设机构": ["内设机构", "机构设置", "股室设置"],
+      "下属单位": ["下属单位", "直属单位", "二级机构"]
+    }
+  },
+  "yangcheng":{
+    "start_url": "https://xxgk.yczf.gov.cn/",
+    "department_block_title": "政府工作部门",
+    "department_link_selector": "ul a[href]",
+    "request_delay": 0.2,
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "page_limit": 50,
+    "category_keywords": {
+      "机构法定职责": ["机构法定职责", "机构职责", "法定职责", "部门职责"],
+      "领导信息": ["领导信息", "领导介绍", "领导简介"],
+      "内设机构": ["内设机构", "机构设置", "股室设置"],
+      "下属单位": ["下属单位", "直属单位", "二级机构"]
+    }
+  },
+  "zezhou": {
+    "start_url": "http://xxgk.zezhou.gov.cn/",
+    "department_block_title": "县政府工作部门信息公开",
+    "department_link_selector": "ul a[href]",
+    "request_delay": 0.2,
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "page_limit": 50,
+    "category_keywords": {
+      "机构法定职责": ["机构法定职责", "机构职责", "法定职责", "部门职责"],
+      "领导信息": ["领导信息", "领导介绍", "领导简介"],
+      "内设机构": ["内设机构", "机构设置", "股室设置"],
+      "下属单位": ["下属单位", "直属单位", "二级机构"]
+    }
+  }
+}
